@@ -1,0 +1,7 @@
+{
+  "name": "Remix: Lumen: Holy Bible Study 2",
+  "description": "A spiritual companion app offering AI-powered Bible study, daily verses, and prayer guidance.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
